@@ -207,7 +207,7 @@ python evaluate.py
 
 Download pretrained model weights here:
 
-[ADD GOOGLE DRIVE LINK]
+[Download Model Weights (Google Drive)](https://drive.google.com/drive/folders/1qkwk2RXLAazvtz95b1gwWCwVE1y0LRgM?usp=sharing)
 
 ---
 
