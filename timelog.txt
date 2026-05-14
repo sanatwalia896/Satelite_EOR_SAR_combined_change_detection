@@ -1,0 +1,57 @@
+```text
+Project Development Time and Resource Log
+=========================================
+
+Total Estimated Development Time:
+~20–30 hours
+
+Time Allocation:
+- ~8 hours: model training and experimentation
+- ~4 hours: debugging, checkpoint recovery, Colab issues, and training stabilization
+- Remaining time:
+  - architectural research and exploration
+  - EO–SAR multimodal learning concepts
+  - SAR preprocessing investigation
+  - attention mechanism exploration
+  - implementation refinement
+  - documentation and report writing
+
+Development Context:
+The project was completed alongside ongoing college academic work and dissertation-related responsibilities. Due to limited available time and compute resources, development focused on building a technically sound and practically feasible multimodal EO–SAR pipeline within constrained conditions.
+
+Primary Environment:
+- Google Colab
+- NVIDIA T4 GPU
+- Google Drive checkpoint storage
+
+Libraries Used:
+- PyTorch
+- Torchvision
+- TorchGeo
+- NumPy
+- OpenCV
+- Matplotlib
+
+Key Engineering Challenges:
+- EO–SAR modality gap
+- SAR speckle noise
+- severe class imbalance
+- limited Colab GPU runtime
+- interrupted training sessions
+- memory limitations during multimodal fusion training
+
+Optimization Strategies:
+- mixed precision training (AMP)
+- staged fine-tuning
+- checkpoint recovery
+- patch-based training
+- positive patch sampling
+- gradient clipping
+- subset continuation training
+
+Limitations:
+- limited full-dataset training duration
+- restricted hyperparameter exploration
+- constrained GPU resources
+- limited large-scale experimentation
+```
