@@ -164,16 +164,19 @@ The reduced test performance highlights the difficulty of generalizing across he
 
 ```text
 .
-├── notebooks/
-├── checkpoints/
+├── src/
+│   ├── models.py         # Hybrid Pseudo-Siamese network architecture
+│   ├── dataset.py        # GeoTIFF dataset & DataLoader utilities
+│   ├── losses.py         # Hybrid BCE + Dice + Focal loss
+│   ├── train.py          # Training script
+│   ├── evaluate.py       # Evaluation script
+│   ├── inference.py      # Single-image inference with sliding window
+│   └── utils.py          # Metrics, checkpointing, plotting
+├── Training/
+├── Reports/
 ├── visualizations/
-├── report/
-├── train.py
-├── evaluate.py
-├── model.py
-├── dataset.py
-├── losses.py
 ├── requirements.txt
+├── timelog.txt
 └── README.md
 ```
 
